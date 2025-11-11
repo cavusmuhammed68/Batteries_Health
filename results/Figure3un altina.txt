@@ -1,0 +1,11 @@
+=== Performance Summary (Average of 10 Days) ===
+           Cost    CO₂    SOH  Renewable   Peak
+Method                                         
+Baseline  1.325  1.293  0.891      0.378  1.199
+H-RPEM    0.761  0.792  0.958      0.424  0.903
+SMPC      0.914  0.915  0.941      0.397  0.898
+
+→ Cost reduction ≈ 23.9%
+→ CO₂ reduction ≈ 20.8%
+→ SOH gain ≈ 6.70%
+→ Peak load reduction ≈ 9.7%
